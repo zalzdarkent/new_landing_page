@@ -26,8 +26,8 @@ export function TypoMorph({ reducedMotion }: { reducedMotion: boolean }) {
       const img = root.querySelector('.ty-img');
       const cap = root.querySelectorAll('.ty-cap');
 
-      gsap.set(form, wide ? { x: '9vw', scale: 1.25, letterSpacing: '0.12em' } : { y: '-6svh', scale: 1.1, letterSpacing: '0.08em' });
-      gsap.set(work, wide ? { x: '-9vw', scale: 1.25, letterSpacing: '0.12em', color: 'rgba(22,22,20,0)' } : { y: '6svh', scale: 1.1, letterSpacing: '0.08em', color: 'rgba(22,22,20,0)' });
+      gsap.set(form, wide ? { xPercent: -50, yPercent: -50, x: '9vw', scale: 1.25, letterSpacing: '0.12em' } : { xPercent: -50, yPercent: -50, y: '-6svh', scale: 1.1, letterSpacing: '0.08em' });
+      gsap.set(work, wide ? { xPercent: -50, yPercent: -50, x: '-9vw', scale: 1.25, letterSpacing: '0.12em', color: 'rgba(22,22,20,0)' } : { xPercent: -50, yPercent: -50, y: '6svh', scale: 1.1, letterSpacing: '0.08em', color: 'rgba(22,22,20,0)' });
       gsap.set(slot, { clipPath: 'inset(44% 42% 44% 42% round 999px)' });
       gsap.set(img, { scale: 1.5 });
       gsap.set(cap, { opacity: 0, y: 12 });
